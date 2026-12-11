@@ -26,6 +26,13 @@ When the system detects a fire condition or temperature beyond the programmed th
 - Arduino IDE
 - Arduino Uno
 
+## Project Images
+### Hardware Setup
+![Hardware Setup](hardware.jpeg)
+
+### Circuit Diagram
+![Circuit Diagram](circuit.jpeg)
+
 ## Project Files
 - `safety_first.ino` – Arduino source code.
 - `safety first.pdf` – Project documentation.
